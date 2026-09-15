@@ -69,4 +69,30 @@ Alongside my university studies, I'm continuously developing new skills through 
 - **Google Data Analytics Professional Certificate** *(in progress)*
 - **Samsung Innovation Campus**
   - Coding & Programming *(☑️)*
-  - Big Data *(in progress)*
+  - Big Data *(☑️)*
+  - Artificial  Intelligence *(next)*
+
+ ## ✦ Projects
+
+*Selected projects exploring scientific questions through computational methods, data analysis, and programming.*
+
+### 1. SIPI Wildfires — Forest Fire Prediction and Simulation System
+**Samsung Innovation Campus × Innovacien · Big Data Specialization**
+
+An interactive machine learning and geospatial visualization platform designed to predict, project, and simulate wildfire risk across mainland Chile.
+
+- **ML Approach:** XGBoost V2 model trained using strict temporal validation (2002–2018 training vs. 2019–2020 blind testing) to prevent data leakage. Live local explainability using SHAP TreeExplainer.
+- **Geospatial Pipeline:** Integration of 22 variables combining historical CONAF/Itrend records (109,000 events), real 2022 land-use data from MapBiomas (30 m GeoTIFF), NASA SRTM topography (elevation and slope), geodesic distance to populated areas (GeoNames + BallTree), and real-time hourly weather data via the Open-Meteo API.
+- **Performance & Deployment:** ROC-AUC of 0.7932 and 88.84% recall for wildfire detection. Developed an interactive web application (Flask + Leaflet SPA) featuring a dynamic risk gauge, 7-day forecast, and climate-based What-If simulator.
+- **Repository:** [Cassieopeiae/Sipi_incendios](https://github.com/Cassieopeiae/Sipi_incendios)
+- **Web Demo:** [sipi-incendios.onrender.com](https://sipi-incendios.onrender.com/)
+
+### 2. SIPI AI — Flood Prediction System
+**Samsung Innovation Campus × Innovacien · Coding & Programming**
+
+An artificial intelligence system designed to provide early warnings for river flooding across 392 watersheds in Chile, providing up to 48 hours of response time ahead of extreme weather events.
+
+- **ML Approach:** XGBoost regression and classification models to predict river discharge and flood probability. Explainable AI (SHAP-based filtering) and anti-hallucination heuristics.
+- **Performance:** Real-time predictions using integrated satellite-derived (ERA5) and hydrological (CAMELS-CL) data through a low-latency Streamlit dashboard. Achieved NSE > 0.75 across nearly 60% of national monitoring stations.
+- **Repository:** [Cassieopeiae/sic_2026_c-p_cohort_2](https://github.com/Cassieopeiae/sic_2026_c-p_cohort_2)
+- **Web Demo:** [sic2026c-pcohort2-cfcjentye7habtrqdqyl63.streamlit.app](https://sic2026c-pcohort2-cfcjentye7habtrqdqyl63.streamlit.app/)
