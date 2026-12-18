@@ -67,10 +67,10 @@ Git • GitHub • Markdown
 Alongside my university studies, I'm continuously developing new skills through professional certificates and technical programmes.
 
 - **Google Data Analytics Professional Certificate** *(in progress)*
-- **Samsung Innovation Campus**
+- **Samsung Innovation Campus** *(Completed)*
   - Coding & Programming *(☑️)*
   - Big Data *(☑️)*
-  - Artificial  Intelligence *(next)*
+  - Artificial  Intelligence *(☑️)*
 
  ## ✦ Projects
 
@@ -96,3 +96,14 @@ An artificial intelligence system designed to provide early warnings for river f
 - **Performance:** Real-time predictions using integrated satellite-derived (ERA5) and hydrological (CAMELS-CL) data through a low-latency Streamlit dashboard. Achieved NSE > 0.75 across nearly 60% of national monitoring stations.
 - **Repository:** [Cassieopeiae/sic_2026_c-p_cohort_2](https://github.com/Cassieopeiae/sic_2026_c-p_cohort_2)
 - **Web Demo:** [sic2026c-pcohort2-cfcjentye7habtrqdqyl63.streamlit.app](https://sic2026c-pcohort2-cfcjentye7habtrqdqyl63.streamlit.app/)
+
+### 3. MOSAIC — Planetary Analog Explorer
+**NASA Space Apps Challenge 2026 · Team Project**
+
+An interactive geospatial platform designed to identify, explore, and compare terrestrial environments that resemble potential sites for permanent lunar bases and future Mars missions.
+
+- **Earth Observation & Planetary Data:** Integration and exploration of open Earth-observation and planetary datasets from NASA and other scientific sources, covering geological, topographic, spectral, hydrological, and subsurface characteristics.
+- **Geospatial Analysis:** Contributed to data preprocessing, spatial analysis, and the development of an interactive framework for comparing terrestrial environments with lunar and Martian targets.
+- **Web Development:** Contributed to the implementation of the interactive platform using Next.js, React, TypeScript, Tailwind CSS, and Leaflet, including map-based exploration and visualization tools.
+- **Repository:** [Cassieopeiae/MosaicEarth](https://github.com/Cassieopeiae/MosaicEarth)
+- **Web Demo:** [mosaicworld.earth](https://mosaicworld.earth/)
